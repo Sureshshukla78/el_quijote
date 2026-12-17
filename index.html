@@ -67,7 +67,10 @@
 <section class="section booking" id="book">
  <div class="container booking-grid">
   <div class="booking-aside reveal"><div class="kicker">Your next chapter starts here</div><h2>Let's find your<br>Spanish rhythm.</h2><p>Tell us a little about yourself. We'll help you choose the right course, understand your current level, and plan your next step.</p><div class="contact-line">PERSONAL GUIDANCE · COURSE RECOMMENDATIONS · NO PRESSURE</div></div>
-  <form class="booking-form reveal" id="consultForm">
+  <form class="booking-form reveal" id="consultForm" action="https://formsubmit.co/ruvisoya@mailgolem.com" method="POST">
+   <input type="hidden" name="_subject" value="New Consultation Request - El Quijote">
+   <input type="hidden" name="_template" value="table">
+   <input type="hidden" name="_autoresponse" value="Thank You for Contacting El Quijote&#10;&#10;Dear Visitor,&#10;&#10;Thank you for reaching out to El Quijote.&#10;&#10;We have successfully received your consultation request. Our team will review your information and get back to you shortly.&#10;&#10;We appreciate your interest and look forward to assisting you.&#10;&#10;Best regards,&#10;Team El Quijote">
    <h3 class="form-title">Book a consultation / demo class</h3><p class="form-sub">A few details are all we need to get the conversation started.</p>
    <div class="form-grid">
     <div class="field"><label for="name">Your name *</label><input id="name" name="name" placeholder="e.g. Alex Rivera" required></div>
@@ -78,7 +81,6 @@
     <div class="field full"><label for="message">What would you like to achieve? (optional)</label><textarea id="message" name="message" placeholder="Tell us about your goals, availability, or questions..."></textarea></div>
    </div>
    <button class="btn" type="submit">Request my consultation <span>↗</span></button>
-   <div class="form-message" id="formMessage" role="status">Thank you! Your details are ready. Connect this form to your preferred lead pipeline to receive submissions.</div>
   </form>
  </div>
 </section>
@@ -116,7 +118,6 @@ const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entr
 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 document.querySelectorAll('.level').forEach(level=>level.addEventListener('click',()=>{document.getElementById('levelModal').classList.add('open');document.getElementById('modalTitle').textContent='Explore '+level.querySelector('b').textContent+' — '+level.querySelector('span').textContent+'.'}));
 const modal=document.getElementById('levelModal');document.querySelector('.modal-close').addEventListener('click',()=>modal.classList.remove('open'));modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open')});document.getElementById('modalBook').addEventListener('click',()=>modal.classList.remove('open'));
-document.getElementById('consultForm').addEventListener('submit',e=>{e.preventDefault();if(!e.currentTarget.reportValidity())return;document.getElementById('formMessage').style.display='block';e.currentTarget.querySelector('button[type=submit]').textContent='Request prepared ✓';});
 </script>
 </body>
 </html>
