@@ -1,0 +1,572 @@
+{
+  "quiz": {
+    "id": "spanish-level-assessment-001",
+    "version": "1.0",
+    "title": "Find Your Spanish Level",
+    "subtitle": "Discover your Spanish proficiency from A1 to C1",
+    "language": "en",
+    "targetLanguage": "Spanish",
+    "assessmentFramework": "CEFR",
+    "durationSeconds": 300,
+    "totalQuestions": 15,
+    "totalPoints": 15,
+    "questionsPerLevel": 3,
+    "allowPrevious": true,
+    "allowQuestionSkip": true,
+    "shuffleQuestions": false,
+    "shuffleOptions": false,
+    "showCorrectAnswers": false,
+    "submitOnTimeout": true,
+    "instructions": [
+      "Answer all 15 questions.",
+      "Select only one answer per question.",
+      "You have five minutes to complete the assessment.",
+      "You can navigate between questions before submitting.",
+      "Your result will suggest your Spanish learning level."
+    ],
+    "levels": [
+      {
+        "id": "A1",
+        "name": "Beginner",
+        "description": "You understand and use basic Spanish expressions.",
+        "questionIds": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "id": "A2",
+        "name": "Elementary",
+        "description": "You can communicate in simple everyday situations.",
+        "questionIds": [
+          "Q004",
+          "Q005",
+          "Q006"
+        ]
+      },
+      {
+        "id": "B1",
+        "name": "Intermediate",
+        "description": "You can communicate about familiar topics and everyday experiences.",
+        "questionIds": [
+          "Q007",
+          "Q008",
+          "Q009"
+        ]
+      },
+      {
+        "id": "B2",
+        "name": "Upper Intermediate",
+        "description": "You can understand and communicate with greater fluency and detail.",
+        "questionIds": [
+          "Q010",
+          "Q011",
+          "Q012"
+        ]
+      },
+      {
+        "id": "C1",
+        "name": "Advanced",
+        "description": "You can understand complex language and express ideas effectively.",
+        "questionIds": [
+          "Q013",
+          "Q014",
+          "Q015"
+        ]
+      }
+    ],
+    "scoring": {
+      "type": "progressive_level_mastery",
+      "pointsPerCorrectAnswer": 1,
+      "pointsPerIncorrectAnswer": 0,
+      "minimumCorrectPerLevel": 2,
+      "questionsRequiredPerLevel": 3,
+      "rule": "A level is passed when at least 2 out of its 3 questions are correct. Award the highest consecutive level passed, starting from A1.",
+      "fallbackLevel": "A1",
+      "levels": {
+        "A1": {
+          "minimumCorrect": 2
+        },
+        "A2": {
+          "minimumCorrect": 2,
+          "requiresPreviousLevel": true
+        },
+        "B1": {
+          "minimumCorrect": 2,
+          "requiresPreviousLevel": true
+        },
+        "B2": {
+          "minimumCorrect": 2,
+          "requiresPreviousLevel": true
+        },
+        "C1": {
+          "minimumCorrect": 2,
+          "requiresPreviousLevel": true
+        }
+      }
+    },
+    "questions": [
+      {
+        "id": "Q001",
+        "level": "A1",
+        "skill": "grammar",
+        "question": "Choose the correct sentence.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Yo soy estudiante."
+          },
+          {
+            "id": "B",
+            "text": "Yo es estudiante."
+          },
+          {
+            "id": "C",
+            "text": "Yo eres estudiante."
+          },
+          {
+            "id": "D",
+            "text": "Yo está estudiante."
+          }
+        ],
+        "correctAnswer": "A",
+        "points": 1
+      },
+      {
+        "id": "Q002",
+        "level": "A1",
+        "skill": "vocabulary",
+        "question": "What does 'Buenos días' mean?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Good evening"
+          },
+          {
+            "id": "B",
+            "text": "Good morning"
+          },
+          {
+            "id": "C",
+            "text": "Good night"
+          },
+          {
+            "id": "D",
+            "text": "Goodbye"
+          }
+        ],
+        "correctAnswer": "B",
+        "points": 1
+      },
+      {
+        "id": "Q003",
+        "level": "A1",
+        "skill": "grammar",
+        "question": "Complete the sentence: María _____ de España.",
+        "options": [
+          {
+            "id": "A",
+            "text": "soy"
+          },
+          {
+            "id": "B",
+            "text": "eres"
+          },
+          {
+            "id": "C",
+            "text": "es"
+          },
+          {
+            "id": "D",
+            "text": "están"
+          }
+        ],
+        "correctAnswer": "C",
+        "points": 1
+      },
+      {
+        "id": "Q004",
+        "level": "A2",
+        "skill": "grammar",
+        "question": "Complete the sentence: Ayer yo _____ al cine.",
+        "options": [
+          {
+            "id": "A",
+            "text": "voy"
+          },
+          {
+            "id": "B",
+            "text": "fui"
+          },
+          {
+            "id": "C",
+            "text": "iba a"
+          },
+          {
+            "id": "D",
+            "text": "iré"
+          }
+        ],
+        "correctAnswer": "B",
+        "points": 1
+      },
+      {
+        "id": "Q005",
+        "level": "A2",
+        "skill": "grammar",
+        "question": "Choose the correct sentence.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Me gusta los libros."
+          },
+          {
+            "id": "B",
+            "text": "Me gustan los libros."
+          },
+          {
+            "id": "C",
+            "text": "Yo gusto los libros."
+          },
+          {
+            "id": "D",
+            "text": "Me gustas los libros."
+          }
+        ],
+        "correctAnswer": "B",
+        "points": 1
+      },
+      {
+        "id": "Q006",
+        "level": "A2",
+        "skill": "vocabulary",
+        "question": "Complete the sentence: Estudio español _____ trabajar en Madrid.",
+        "options": [
+          {
+            "id": "A",
+            "text": "por"
+          },
+          {
+            "id": "B",
+            "text": "desde"
+          },
+          {
+            "id": "C",
+            "text": "para"
+          },
+          {
+            "id": "D",
+            "text": "sobre"
+          }
+        ],
+        "correctAnswer": "C",
+        "points": 1
+      },
+      {
+        "id": "Q007",
+        "level": "B1",
+        "skill": "grammar",
+        "question": "Complete the sentence: Si tuviera más tiempo, _____ español todos los días.",
+        "options": [
+          {
+            "id": "A",
+            "text": "estudio"
+          },
+          {
+            "id": "B",
+            "text": "estudiaría"
+          },
+          {
+            "id": "C",
+            "text": "estudié"
+          },
+          {
+            "id": "D",
+            "text": "estudiaré"
+          }
+        ],
+        "correctAnswer": "B",
+        "points": 1
+      },
+      {
+        "id": "Q008",
+        "level": "B1",
+        "skill": "grammar",
+        "question": "Choose the correct sentence.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Espero que vienes mañana."
+          },
+          {
+            "id": "B",
+            "text": "Espero que vendrás mañana."
+          },
+          {
+            "id": "C",
+            "text": "Espero que vengas mañana."
+          },
+          {
+            "id": "D",
+            "text": "Espero que venir mañana."
+          }
+        ],
+        "correctAnswer": "C",
+        "points": 1
+      },
+      {
+        "id": "Q009",
+        "level": "B1",
+        "skill": "comprehension",
+        "question": "What does 'Aunque estaba cansado, siguió trabajando' mean?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Although he was tired, he continued working."
+          },
+          {
+            "id": "B",
+            "text": "Because he was tired, he stopped working."
+          },
+          {
+            "id": "C",
+            "text": "He started working because he was tired."
+          },
+          {
+            "id": "D",
+            "text": "He was tired after finishing work."
+          }
+        ],
+        "correctAnswer": "A",
+        "points": 1
+      },
+      {
+        "id": "Q010",
+        "level": "B2",
+        "skill": "grammar",
+        "question": "Complete the sentence: No creo que él _____ la respuesta.",
+        "options": [
+          {
+            "id": "A",
+            "text": "sabe"
+          },
+          {
+            "id": "B",
+            "text": "sepa"
+          },
+          {
+            "id": "C",
+            "text": "sabía"
+          },
+          {
+            "id": "D",
+            "text": "sabrá"
+          }
+        ],
+        "correctAnswer": "B",
+        "points": 1
+      },
+      {
+        "id": "Q011",
+        "level": "B2",
+        "skill": "vocabulary",
+        "question": "What does the expression 'Echar de menos' mean?",
+        "options": [
+          {
+            "id": "A",
+            "text": "To criticize someone"
+          },
+          {
+            "id": "B",
+            "text": "To miss someone or something"
+          },
+          {
+            "id": "C",
+            "text": "To arrive late"
+          },
+          {
+            "id": "D",
+            "text": "To forget an appointment"
+          }
+        ],
+        "correctAnswer": "B",
+        "points": 1
+      },
+      {
+        "id": "Q012",
+        "level": "B2",
+        "skill": "grammar",
+        "question": "Choose the correct sentence.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Si hubiera sabido, habría venido antes."
+          },
+          {
+            "id": "B",
+            "text": "Si habría sabido, hubiera venido antes."
+          },
+          {
+            "id": "C",
+            "text": "Si sabría, habría venido antes."
+          },
+          {
+            "id": "D",
+            "text": "Si sabía, habría venido antes."
+          }
+        ],
+        "correctAnswer": "A",
+        "points": 1
+      },
+      {
+        "id": "Q013",
+        "level": "C1",
+        "skill": "grammar",
+        "question": "Complete the sentence: Por más que _____, no conseguirás convencerlo.",
+        "options": [
+          {
+            "id": "A",
+            "text": "insistes"
+          },
+          {
+            "id": "B",
+            "text": "insististe"
+          },
+          {
+            "id": "C",
+            "text": "insistas"
+          },
+          {
+            "id": "D",
+            "text": "insistirás"
+          }
+        ],
+        "correctAnswer": "C",
+        "points": 1
+      },
+      {
+        "id": "Q014",
+        "level": "C1",
+        "skill": "vocabulary",
+        "question": "In formal Spanish, what does 'Zanjar un asunto' mean?",
+        "options": [
+          {
+            "id": "A",
+            "text": "To postpone a matter"
+          },
+          {
+            "id": "B",
+            "text": "To settle or resolve a matter"
+          },
+          {
+            "id": "C",
+            "text": "To complicate a matter"
+          },
+          {
+            "id": "D",
+            "text": "To discuss a matter informally"
+          }
+        ],
+        "correctAnswer": "B",
+        "points": 1
+      },
+      {
+        "id": "Q015",
+        "level": "C1",
+        "skill": "comprehension",
+        "question": "What does 'No es que carezca de interés, sino que no dispongo de tiempo' imply?",
+        "options": [
+          {
+            "id": "A",
+            "text": "The speaker is not interested in the subject."
+          },
+          {
+            "id": "B",
+            "text": "The speaker has enough time but no interest."
+          },
+          {
+            "id": "C",
+            "text": "The speaker is interested but lacks available time."
+          },
+          {
+            "id": "D",
+            "text": "The speaker has decided to abandon the subject."
+          }
+        ],
+        "correctAnswer": "C",
+        "points": 1
+      }
+    ],
+    "results": {
+      "A1": {
+        "title": "Beginner Spanish",
+        "heading": "Your estimated Spanish level is A1!",
+        "description": "You are beginning your Spanish journey. You can work on essential vocabulary, basic expressions and everyday communication.",
+        "recommendedCourse": "A1 Spanish Foundation",
+        "cta": "Start Your Spanish Journey"
+      },
+      "A2": {
+        "title": "Elementary Spanish",
+        "heading": "Your estimated Spanish level is A2!",
+        "description": "You have a foundation in Spanish and can handle simple everyday conversations. Continue building your grammar and vocabulary.",
+        "recommendedCourse": "A2 Spanish Development",
+        "cta": "Continue Learning Spanish"
+      },
+      "B1": {
+        "title": "Intermediate Spanish",
+        "heading": "Your estimated Spanish level is B1!",
+        "description": "You can understand and communicate about familiar topics. Develop your confidence and independent communication skills.",
+        "recommendedCourse": "B1 Spanish Preparation",
+        "cta": "Improve Your Spanish"
+      },
+      "B2": {
+        "title": "Upper Intermediate Spanish",
+        "heading": "Your estimated Spanish level is B2!",
+        "description": "You demonstrate a good command of Spanish. Strengthen your fluency, comprehension and ability to express complex ideas.",
+        "recommendedCourse": "B2 Spanish Preparation",
+        "cta": "Take Your Spanish Further"
+      },
+      "C1": {
+        "title": "Advanced Spanish",
+        "heading": "Your estimated Spanish level is C1!",
+        "description": "You demonstrate advanced Spanish language knowledge. Continue refining your fluency and mastery of complex communication.",
+        "recommendedCourse": "C1 Advanced Spanish",
+        "cta": "Explore Advanced Spanish"
+      }
+    },
+    "leadForm": {
+      "title": "Start Your Spanish Learning Journey",
+      "description": "Share your details and our team will help you find the right Spanish course.",
+      "fields": [
+        {
+          "name": "fullName",
+          "label": "Full Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email Address",
+          "type": "email",
+          "required": true
+        },
+        {
+          "name": "phone",
+          "label": "Phone / WhatsApp Number",
+          "type": "tel",
+          "required": true
+        }
+      ],
+      "consentRequired": true,
+      "consentText": "I agree to be contacted by the Spanish learning team regarding courses and learning opportunities.",
+      "submitButton": "Submit My Details"
+    },
+    "thankYou": {
+      "title": "¡Muchas gracias!",
+      "heading": "Thank You for Your Interest!",
+      "message": "Your details have been received successfully. Our team will get in touch with you soon to discuss your Spanish learning journey and the available course options.",
+      "button": "Close"
+    }
+  }
+}

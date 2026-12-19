@@ -17,3 +17,9 @@ Serve the repository root with a local static web server (such as VS Code Live S
 ## GitHub Pages
 
 Publish the repository root (or the root of the configured publishing branch). All page asset URLs are relative, so the site also works under a GitHub Pages project subpath.
+
+## Spanish level assessment
+
+The Find My Level assessment is frontend-only. Question bank and configuration are in `data/spanish-level-assessment.json`. The modal, UI screens, timer, result flow, and lead form use assets under `assets/css/spanish-assessment.css` and `assets/js/`.
+
+Scoring is implemented in `assets/js/quizScoringService.js`. Local form submission is implemented in `assets/js/assessmentSubmissionService.js`; add any future email or API integration in `handleAssessmentSubmission()`. No personal assessment data is stored in localStorage or sessionStorage and no backend request is made.
