@@ -1,0 +1,73 @@
+@media (max-width: 760px) {
+  .modal.faculty-modal {
+    padding: max(8px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right)) max(8px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left));
+  }
+
+  .faculty-modal-card {
+    display: flex;
+    flex-direction: column;
+    width: min(520px, calc(100vw - 16px));
+    height: min(760px, 100%);
+    max-height: 100%;
+    overflow: hidden;
+  }
+
+  .faculty-modal-content {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-height: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .faculty-modal-portrait {
+    flex: 0 0 clamp(145px, 26dvh, 220px);
+    height: auto;
+    min-height: 0;
+    padding: 12px;
+    border-right: 0;
+    border-bottom: 1px solid rgba(111, 29, 53, .08);
+  }
+
+  .faculty-modal-portrait img {
+    width: auto;
+    max-width: 100%;
+    height: 100%;
+    max-height: 100%;
+  }
+
+  .faculty-modal-details {
+    flex: 0 0 auto;
+    padding: 22px 20px 24px;
+  }
+
+  .faculty-modal-close {
+    top: 10px;
+    right: 10px;
+  }
+}
+
+@media (max-width: 420px) {
+  .faculty-modal-info,
+  .faculty-modal-actions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .faculty-modal-details {
+    padding: 20px 18px 22px;
+  }
+}
+
+@media (max-width: 380px) {
+  .faculty-modal-details h3 {
+    font-size: 26px;
+    overflow-wrap: anywhere;
+  }
+
+  .faculty-modal-action {
+    padding-inline: 10px;
+  }
+}
